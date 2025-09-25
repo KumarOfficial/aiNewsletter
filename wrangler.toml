@@ -1,0 +1,11 @@
+name = "ai-newsletter-worker"
+main = "worker/index.ts"
+compatibility_date = "2024-09-10"
+usage_model = "bundled"
+workers_dev = true
+
+[vars]
+# Placeholder vars; use .dev.vars for local or Dashboard secrets in prod
+
+[dev]
+port = 8787

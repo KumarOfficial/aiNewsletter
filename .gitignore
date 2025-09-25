@@ -1,0 +1,15 @@
+# Node
+node_modules
+.pnpm-store
+
+# Env
+.env
+.dev.vars
+
+# Build
+.dist
+build
+coverage
+.vite
+.DS_Store
+.venv
